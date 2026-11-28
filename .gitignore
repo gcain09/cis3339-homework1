@@ -1,0 +1,5 @@
+node_modules/
+frontend/dist/
+package-lock.json.bak
+.DS_Store
+# NOTE: .env is intentionally NOT ignored. The assignment requires the real .env to be committed.
